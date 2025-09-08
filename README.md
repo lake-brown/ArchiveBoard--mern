@@ -2,17 +2,6 @@
 
 ArchiveBoard is a full-stack web application built using the MERN stack (MongoDB, Express.js, React, Node.js). It allows users to archive, organize, and manage content efficiently with a responsive and intuitive interface.
 
-## Table of Contents
-
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Installation](#installation)
-  - [Backend Setup](#backend-setup)
-  - [Frontend Setup](#frontend-setup)
-- [Usage](#usage)
-- [Contributing](#contributing)
-- [License](#license)
-
 ## Features
 
 - **CRUD Operations**: Create, read, update, and delete archived items.
